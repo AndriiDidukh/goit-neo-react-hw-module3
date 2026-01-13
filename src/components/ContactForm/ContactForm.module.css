@@ -1,0 +1,16 @@
+.contactBox {
+  display: flex;
+  width: 320px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 24px;
+}
+
+.contactInput {
+  width: 310px;
+}
+
+.error {
+  color: #ff0000;
+}
